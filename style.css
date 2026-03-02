@@ -1,0 +1,76 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffdae0; /* Rosa pastel */
+    overflow: hidden; /* Evita que aparezcan barras de scroll con los corazones */
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    z-index: 10; /* Asegura que el cuadro esté por encima de los corazones */
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 2.5rem;
+}
+
+.botones {
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+}
+
+#btnSi {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#btnNo {
+    background-color: #ccc;
+    color: #333;
+}
+
+.mensaje-extra {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color: #ff4d6d;
+    font-weight: bold;
+}
+
+/* Estilo de los corazones flotantes */
+.corazon {
+    position: absolute;
+    bottom: -10%;
+    font-size: 2rem;
+    color: #ff4d6d;
+    user-select: none;
+    animation: flotar 4s linear forwards;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
